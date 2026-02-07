@@ -1,0 +1,41 @@
+//
+//  Localizable.strings
+//  TynysDay
+//
+
+/* Tabs */
+"tab.home" = "Главная";
+"tab.forecast" = "Прогноз";
+"tab.routes" = "Маршруты";
+"tab.health" = "Здоровье";
+"tab.profile" = "Профиль";
+
+/* Profile */
+"profile.title" = "Профиль";
+"profile.section.account" = "Аккаунт";
+"profile.section.preferences" = "Настройки";
+"profile.section.language" = "Язык";
+"profile.section.conditions" = "Заболевания";
+"profile.section.actions" = "Действия";
+
+"profile.email" = "Email";
+"profile.city.placeholder" = "Город";
+"profile.darkmode" = "Тёмная тема";
+"profile.language" = "Язык";
+
+"profile.save" = "Сохранить";
+"profile.signout" = "Выйти";
+
+/* Conditions */
+"condition.asthma" = "Астма";
+"condition.bronchitis" = "Бронхит";
+"condition.allergy" = "Аллергия";
+"condition.copd" = "ХОБЛ";
+"condition.other" = "Другое";
+
+/* Health */
+"health.title" = "Здоровье";
+"health.placeholder" = "Журнал здоровья (скоро)";
+
+/* Common */
+"common.loading" = "Загрузка…";

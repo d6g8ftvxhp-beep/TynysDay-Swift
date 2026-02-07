@@ -1,0 +1,41 @@
+//
+//  Localizable.strings
+//  TynysDay
+//
+
+/* Tabs */
+"tab.home" = "Басты бет";
+"tab.forecast" = "Болжам";
+"tab.routes" = "Маршруттар";
+"tab.health" = "Денсаулық";
+"tab.profile" = "Профиль";
+
+/* Profile */
+"profile.title" = "Профиль";
+"profile.section.account" = "Аккаунт";
+"profile.section.preferences" = "Баптаулар";
+"profile.section.language" = "Тіл";
+"profile.section.conditions" = "Аурулар";
+"profile.section.actions" = "Әрекеттер";
+
+"profile.email" = "Email";
+"profile.city.placeholder" = "Қала";
+"profile.darkmode" = "Қараңғы тақырып";
+"profile.language" = "Тіл";
+
+"profile.save" = "Сақтау";
+"profile.signout" = "Шығу";
+
+/* Conditions */
+"condition.asthma" = "Астма";
+"condition.bronchitis" = "Бронхит";
+"condition.allergy" = "Аллергия";
+"condition.copd" = "ӨСОА";
+"condition.other" = "Басқа";
+
+/* Health */
+"health.title" = "Денсаулық";
+"health.placeholder" = "Денсаулық журналы (жақында)";
+
+/* Common */
+"common.loading" = "Жүктелуде…";

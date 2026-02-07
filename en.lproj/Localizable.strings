@@ -1,0 +1,41 @@
+//
+//  Localizable.strings
+//  TynysDay
+//
+
+/* Tabs */
+"tab.home" = "Home";
+"tab.forecast" = "Forecast";
+"tab.routes" = "Routes";
+"tab.health" = "Health";
+"tab.profile" = "Profile";
+
+/* Profile */
+"profile.title" = "Profile";
+"profile.section.account" = "Account";
+"profile.section.preferences" = "Preferences";
+"profile.section.language" = "Language";
+"profile.section.conditions" = "Conditions";
+"profile.section.actions" = "Actions";
+
+"profile.email" = "Email";
+"profile.city.placeholder" = "City";
+"profile.darkmode" = "Dark Mode";
+"profile.language" = "Language";
+
+"profile.save" = "Save";
+"profile.signout" = "Sign out";
+
+/* Conditions */
+"condition.asthma" = "Asthma";
+"condition.bronchitis" = "Bronchitis";
+"condition.allergy" = "Allergy";
+"condition.copd" = "COPD";
+"condition.other" = "Other";
+
+/* Health */
+"health.title" = "Health";
+"health.placeholder" = "Health log (coming soon)";
+
+/* Common */
+"common.loading" = "Loading…";
